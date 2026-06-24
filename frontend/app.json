@@ -4,12 +4,10 @@
     "slug": "frontend",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
 
-    "experiments": {
-      "baseUrl": "/LeafFlow/"
-    },
+    "icon": "./assets/icon.png",
+
+    "userInterfaceStyle": "light",
 
     "ios": {
       "supportsTablet": true
@@ -26,7 +24,12 @@
     },
 
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+
+    "experiments": {
+      "baseUrl": "/LeafFlow/"
     },
 
     "extra": {

@@ -6,9 +6,15 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+
+    "experiments": {
+      "baseUrl": "/LeafFlow/"
+    },
+
     "ios": {
       "supportsTablet": true
     },
+
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -18,9 +24,11 @@
       },
       "package": "com.ahnaf_arroziqi.frontend"
     },
+
     "web": {
       "favicon": "./assets/favicon.png"
     },
+
     "extra": {
       "eas": {
         "projectId": "0dc76c73-e0fe-4d96-9fac-88a478a35c4c"
